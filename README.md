@@ -1,11 +1,6 @@
 # Hi, I'm Pete Sramek 👋
 
-I am an independent, hands-on software engineering and cloud consultant with 20 years of experience across product engineering, software delivery, and production operations, working primarily within the Microsoft ecosystem.
-
-My work is guided by Minimum Necessary Complexity. Technical decisions should remain proportional to the actual need, deliver meaningful customer value, support reliable operations, and justify the cost and responsibility they introduce.
-
-
-Learn more about my consulting work  at [petesramek.com](https://petesramek.com) or you can connect on [LinkedIn](https://www.linkedin.com/in/petesramek/).
+A software engineering with 20 years of experience focusing on reliability and performance.
 
 ### Frameworks
 
@@ -28,7 +23,6 @@ Learn more about my consulting work  at [petesramek.com](https://petesramek.com)
 - Distributed, service-oriented, microservice, and stateful actor systems
 - Multi-tenant SaaS platforms with strict data and identity boundaries
 - Legacy systems requiring stabilization and preparation for modernization
-
 
 ### Concerns
 
